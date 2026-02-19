@@ -1,0 +1,31 @@
+Byte-compiled / optimized / DLL files
+
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual Environments
+
+venv/
+env/
+.venv/
+.env/
+
+IDEs and Editors
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+OS generated files
+
+.DS_Store
+Thumbs.db
+
+Data and Outputs (Optional: Comment out if you want to upload field_data.csv)
+
+*.csv
+*.png
+*.pdf
+*.svg
